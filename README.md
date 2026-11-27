@@ -34,7 +34,7 @@ This notebook investigates three questions:
 Coders-of-Bangalore/
 ├── coders_of_bangalore.ipynb
 ├── initialdata.txt
-└── README.md
+├── README.md
 ├── finaldata.txt
 ```
 
