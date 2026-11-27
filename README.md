@@ -14,6 +14,7 @@ This notebook investigates three questions:
 1.  Who has the maximum number of posts?
 2.  Who has the maximum number of followers?
 3.  Who follows the maximum number of people?
+4.  How mant categories are there?
 
 ## What the notebook demonstrates
 
@@ -34,9 +35,10 @@ Coders-of-Bangalore/
 ├── coders_of_bangalore.ipynb
 ├── initialdata.txt
 └── README.md
+├── finaldata.txt
 ```
 
-The notebook expects `initialdata.txt` to be in the same directory as
+The notebook expects `initialdata.txt` and `finaldata.txt` to be in the same directory as
 the notebook.
 
 ## Requirements
@@ -51,7 +53,7 @@ external data-analysis libraries such as Pandas or NumPy.
 
 1.  Clone or download this repository.
 
-2.  Make sure `initialdata.txt` is in the project directory.
+2.  Make sure `initialdata.txt` and `finaldata.txt` are in the project directory.
 
 3.  Open the notebook:
 
