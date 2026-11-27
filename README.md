@@ -5,7 +5,7 @@ A beginner-friendly, raw-data analysis project that explores the
 The notebook loads and parses profile records from a text file, converts
 abbreviated numeric values such as `K`, `M`, and `B` into numbers, and
 identifies the users with the highest number of posts, the most
-followers, and the most following.
+followers, the most following and the total number of catetory of pages.
 
 ## Project questions
 
